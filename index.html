@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0" name="viewport"/>
+<title>Spinal Decompression Therapy | ProHealth Physical Medicine</title>
+<!-- Tailwind CSS v3 CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter and Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBlue: '#004a80',
+            brandDarkBlue: '#002d4d',
+            brandGreen: '#a3d154',
+            brandLightGreen: '#b8e078',
+            brandGray: '#f4f7f9',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Montserrat', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-layout">
+    /* Hero Background Overlay */
+    .hero-overlay {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://placehold.co/1920x800/002d4d/FFFFFF?text=Medical+Hero+Background');
+      background-size: cover;
+      background-position: center;
+    }
+    /* Contact Section Background */
+    .contact-section-bg {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1920x1000/004a80/FFFFFF?text=Patient+Lifestyle+Background');
+      background-size: cover;
+      background-position: center;
+    }
+    /* Shadow for cards */
+    .card-shadow {
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Mobile-first responsive enhancements */
+    @media (max-width: 639px) {
+      /* Prevent horizontal overflow */
+      html, body {
+        overflow-x: hidden;
+      }
+
+      /* Tap targets: minimum 44px for all interactive elements */
+      a, button, input, select, textarea, [role="button"] {
+        min-height: 44px;
+      }
+
+      /* Better touch spacing for checkmarks list */
+      .checklist-item {
+        padding: 6px 0;
+      }
+    }
+
+    /* Smooth scrolling for anchor links */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Ensure images never overflow */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 antialiased">
+<!-- BEGIN: Navigation Header -->
+<header class="bg-white border-b sticky top-0 z-50">
+<div class="container mx-auto px-4 py-3 flex flex-col sm:flex-row justify-between items-center gap-2">
+<div data-purpose="logo-container" class="flex-shrink-0">
+<!-- Logo Placeholder from Reference -->
+<img alt="ProHealth Physical Medicine" class="h-10 sm:h-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL7xyFnNnDPXdJLpSDoh00dIZoRb8TuPzFl9_cLj25HVPhhRfDhbe3KWyrC6ZYvZg7tjK9hsmycszvV3peQ8dgVz4G31zeca8OkjrmesGUMX8oO_UHhHSWOA7w3WwUorFK8829mq9lNgdw7uPp3Eia-Q5ZGveoCDz13cbIYW5DmBp20DuYoGyZDH-5zouy9pUEGUgbJW-pxSQIlinyOWtglZ2zZSreC18mQA-hLdKCKrN0M2cwVPEBWg5LEIu3d7esWqUB-N8KEwE"/>
+</div>
+<div class="text-center sm:text-right" data-purpose="header-contact">
+<p class="text-[10px] sm:text-xs text-gray-600 font-semibold uppercase tracking-wider">11239 Ventura Boulevard, Suite 213</p>
+<p class="text-brandBlue font-bold text-sm sm:text-base">Telephone: <a class="hover:underline" href="tel:8189753153">(818) 975-3153</a></p>
+</div>
+</div>
+</header>
+<!-- END: Navigation Header -->
+
+<!-- BEGIN: Hero Section -->
+<section class="hero-overlay text-white py-12 sm:py-16 md:py-24 text-center">
+<div class="container mx-auto px-4 sm:px-6">
+<p class="text-brandGreen font-bold text-base sm:text-lg md:text-xl mb-3 sm:mb-4">$75 New Patient Special</p>
+<h1 class="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-3 sm:mb-4 leading-tight">Spinal Decompression Therapy</h1>
+<h2 class="text-lg sm:text-xl md:text-2xl font-light mb-6 sm:mb-8">A Modern Solution for Chronic Pain</h2>
+<p class="max-w-3xl mx-auto text-base sm:text-lg mb-8 sm:mb-10 text-gray-200 px-2">
+        Experience a non-surgical treatment of severe and chronic lower back pain. Spinal Decompression has nearly a 90% success rate and is FDA cleared.
+      </p>
+<a class="inline-block bg-brandBlue hover:bg-brandDarkBlue text-white font-bold py-4 px-8 sm:px-10 rounded shadow-lg transition duration-300 text-sm sm:text-base" href="#contact-form">
+        Click to Get a New Patient Special
+        <span class="block text-xs font-normal mt-1">$75 New Patient Special</span>
+</a>
+</div>
+</section>
+<!-- END: Hero Section -->
+
+<!-- BEGIN: Explanation & Checklist -->
+<section class="py-12 sm:py-16 md:py-20 bg-white">
+<div class="container mx-auto px-4 sm:px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-12 lg:gap-16 items-center">
+<div data-purpose="content-text">
+<p class="text-brandBlue font-bold tracking-widest text-xs sm:text-sm uppercase mb-2">Treat Chronic Pain</p>
+<h2 class="font-heading text-2xl sm:text-3xl font-bold text-brandDarkBlue mb-4 sm:mb-6">What Is Spinal Decompression Therapy?</h2>
+<div class="space-y-4 text-gray-700 leading-relaxed text-sm sm:text-base">
+<p><strong>Spinal Decompression Therapy</strong> - is a state of the art, non-surgical procedure that effectively treats low back and radiating leg pain.</p>
+<p>Spinal Decompression has nearly a 90% success rate and is FDA cleared. The procedure uses advanced computer controlled traction that gently stretches the spine to take the pressure off the discs and vertebrae.</p>
+<p>Spinal Decompression produces a "negative pressure" within the spinal discs (the padding between the vertebrae) This process pulls nutrients, oxygen and moisture back into the disc <em class="italic text-gray-500">(naturally hydrating the disc, restoring disc height and healing the injury.)</em></p>
+</div>
+<div class="mt-6 sm:mt-8">
+<a class="inline-block bg-brandGreen hover:bg-brandLightGreen text-brandDarkBlue font-bold py-4 px-8 rounded transition duration-300 w-full sm:w-auto text-center text-sm sm:text-base" href="#contact-form">
+              Click to Get a New Patient Special
+              <span class="block text-xs font-normal">$75 New Patient Special</span>
+</a>
+</div>
+</div>
+<div data-purpose="video-checklist">
+<p class="italic text-gray-600 mb-4 text-center lg:text-left text-xs sm:text-sm">The next four minutes could change your life!</p>
+<div class="relative bg-gray-200 aspect-video rounded-lg overflow-hidden card-shadow mb-8 sm:mb-10 flex items-center justify-center">
+<!-- Video Placeholder -->
+<img alt="Video Presentation" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJmF2hfnXPKjbc9axd3qbvcoaBsN4i8gKuUb2WUfA2C8xOPiY5a7Jgk2lGYghhBIhIX-Hl1tOka-HryCbMMhPG-RZjYNjzPOEuzTutW6MRRXnDMUap0NUda7Hq01Uef035RrGZo21ZH__39F_FTd_e3I4zy3xttVMDWr64YOrk4nN_cTogC8laZt6VbEap3OfEhMr8Xw3hbiCdXwx8u7SJivXrU4YLSmRiN7w0aV1IXXpC9Bxu6RNU18YJpp8eX5seIip62xesZfk"/>
+<div class="absolute inset-0 flex items-center justify-center cursor-pointer group">
+<div class="bg-brandBlue/90 p-4 sm:p-6 rounded-full group-hover:scale-110 transition-transform">
+<svg class="h-8 w-8 sm:h-10 sm:w-10 text-white fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"></path></svg>
+</div>
+<div class="absolute mt-20 sm:mt-24 text-white font-bold text-base sm:text-xl uppercase">Click To Play</div>
+</div>
+</div>
+<h3 class="font-heading text-lg sm:text-xl font-bold text-brandBlue mb-4 sm:mb-6">Spinal Decompression Is Recommended For:</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-4">
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Low Back Pain</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Pinched Nerves</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Bulging and Protruding Discs</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Degenerative Discs</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Sciatica</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Spinal Stenosis</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Herniated disc</span>
+</div>
+<div class="flex items-center space-x-2 checklist-item">
+<svg class="h-5 w-5 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg>
+<span class="text-gray-700 text-sm sm:text-base">Numbness &amp; Tingling</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Explanation & Checklist -->
+
+<!-- BEGIN: Offer Details Section -->
+<section class="py-12 sm:py-16 md:py-20 bg-brandGray">
+<div class="container mx-auto px-4 sm:px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-start">
+<div class="order-2 lg:order-1">
+<p class="text-gray-500 font-bold tracking-widest text-xs sm:text-sm uppercase mb-2">Treat Chronic Pain</p>
+<h2 class="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-brandDarkBlue mb-4 sm:mb-6">$75 Spinal Decompression Treatment</h2>
+<p class="text-gray-700 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base">For a limited time, our office is offering Spinal Decompression Treatment Package for only $75! ($397 Value) The package includes:</p>
+<ul class="space-y-3 mb-6 sm:mb-8">
+<li class="flex items-center space-x-2 text-gray-700 text-sm sm:text-base">
+<svg class="h-4 w-4 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+<span><strong>Consultation</strong></span>
+</li>
+<li class="flex items-center space-x-2 text-gray-700 text-sm sm:text-base">
+<svg class="h-4 w-4 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+<span><strong>Qualifying Exam</strong></span>
+</li>
+<li class="flex items-center space-x-2 text-gray-700 text-sm sm:text-base">
+<svg class="h-4 w-4 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+<span><strong>X-ray/MRI review (if necessary)</strong></span>
+</li>
+<li class="flex items-center space-x-2 text-gray-700 text-sm sm:text-base">
+<svg class="h-4 w-4 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+<span><strong>Personalized treatment plan</strong></span>
+</li>
+<li class="flex items-center space-x-2 text-gray-700 text-sm sm:text-base">
+<svg class="h-4 w-4 text-brandGreen flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
+<span><strong>Trial Spinal decompression treatment</strong></span>
+</li>
+</ul>
+<p class="text-xs sm:text-sm text-gray-600 mb-6 sm:mb-8">If you're ready to finally address persistent pain, click below to take advantage of this limited time offer! This could be the answer you've been looking for. Hundreds of thousands are free from back pain without drugs and surgery after using this new advanced treatment. Join them.</p>
+<a class="block w-full text-center bg-brandGreen hover:bg-brandLightGreen text-brandDarkBlue font-bold py-4 sm:py-5 px-8 rounded transition duration-300 text-sm sm:text-base" href="#contact-form">
+            Click to Get a New Patient Special
+            <span class="block text-xs font-normal"> $75 New Patient Special</span>
+</a>
+</div>
+<div class="order-1 lg:order-2">
+<div class="card-shadow rounded-lg overflow-hidden border-4 border-white">
+<img alt="Treatment Image" class="w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-23mArtYZTQLSfT0q3q1ThgsD70rZ0O9laQS65H1WMjOBOspcvRu4TLWRQYDLa9eFHXVmgvMsSx4YEilm0oovM4N2tTRla1hrmaSuFoxUbYCJUnSSzSVNnumz3ZDMzDLb6nPCvxqvnPqZ4FniriNHfrT-sW1bXrn7k9KJtzUHhMV1vvmGIRxX8rBzP8uZM-0lwzFJJxDU3JGmuQIDPLvKe9m9hPBk7PCec_YhZvaNygnHtkJ9DN5l3kl6qFlB5uu0mfvbvehnk2I"/>
+</div>
+<p class="text-xs text-gray-500 mt-2 italic">*This offer is available to New Patients only</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Offer Details Section -->
+
+<!-- BEGIN: Secondary CTA -->
+<section class="py-12 sm:py-16 bg-brandDarkBlue text-white text-center">
+<div class="container mx-auto px-4 sm:px-6">
+<h3 class="font-heading text-xl sm:text-2xl md:text-3xl font-bold mb-3 sm:mb-4">Find Relief From Chronic Pain Without Drugs or Surgery!</h3>
+<p class="text-gray-300 text-sm sm:text-base md:text-lg mb-6 sm:mb-8 max-w-4xl mx-auto">Non-Invasive Treatment For Chronic Back Pain: $75 Offer - Consultation, Qualifying Exam, X-ray/MRI Review (if necessary), Personalized treatment plan, and Trial Spinal decompression treatment ($397 Value)</p>
+<a class="inline-block bg-brandGreen hover:bg-brandLightGreen text-brandDarkBlue font-bold py-4 px-8 sm:px-10 rounded transition duration-300 text-sm sm:text-base" href="#contact-form">
+        Yes! I want the new patient Special!
+        <span class="block text-xs font-normal">Limited Amount Remain</span>
+</a>
+</div>
+</section>
+<!-- END: Secondary CTA -->
+
+<!-- BEGIN: Testimonials Section -->
+<section class="py-12 sm:py-16 md:py-20 bg-white">
+<div class="container mx-auto px-4 sm:px-6">
+<h2 class="font-heading text-2xl sm:text-3xl font-bold text-center text-brandDarkBlue mb-10 sm:mb-16 uppercase tracking-wider">What Our Patients Are Saying</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-brandDarkBlue text-white p-6 sm:p-8 rounded-sm card-shadow flex flex-col items-center text-center">
+<h4 class="font-bold text-lg sm:text-xl mb-2">Shari C.</h4>
+<div class="flex text-brandGreen mb-4 sm:mb-6">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic leading-relaxed text-sm sm:text-base">"ProHealth is a place of total healing! The entire staff is warm, friendly and super competent at what they do. I am experiencing a significant difference in my overall health and most important my chronic back issues are going away! Come here - you won't regret it. The worst you could feel is better!"</p>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white text-gray-800 p-6 sm:p-8 rounded-sm card-shadow flex flex-col items-center text-center border">
+<h4 class="font-bold text-lg sm:text-xl mb-2 text-brandDarkBlue">Stacy W.</h4>
+<div class="flex text-yellow-500 mb-4 sm:mb-6">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic leading-relaxed text-sm sm:text-base">"I can't overstate how incredible this place is. I've lived with excruciating pain that has made me miserable for 7 years now. I've been going to so many practitioners, including "world-renowned" specialists, that I've lost count, but with no improvement. ProHealth is so different that I'm still pinching myself because I don't know how I got so lucky."</p>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-brandDarkBlue text-white p-6 sm:p-8 rounded-sm card-shadow flex flex-col items-center text-center">
+<h4 class="font-bold text-lg sm:text-xl mb-2">Marilyn G.</h4>
+<div class="flex text-brandGreen mb-4 sm:mb-6">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic leading-relaxed text-sm sm:text-base">"I've suffered from neck pain for several years with it just getting worse.... I finally come here and they were able to work with me financially and get me feeling at least 90% better with spinal decompression, trigger point injection and PT. Everyone is truly genuine in wanting to help make you feel better."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials Section -->
+
+<!-- BEGIN: Contact & Form Section -->
+<section class="contact-section-bg py-16 sm:py-20 md:py-24" id="contact-form">
+<div class="container mx-auto px-4 sm:px-6">
+<div class="flex flex-col lg:flex-row gap-10 sm:gap-12 items-center">
+<!-- Left Column: Branding / Marketing -->
+<div class="lg:w-1/2 text-white text-center lg:text-left">
+<div class="flex justify-center lg:justify-start mb-4 sm:mb-6">
+<img alt="Icon" class="h-12 w-12 sm:h-16 sm:w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzCC1ldazagA0_wUaYwg7-GT32CtTvXPuPTdIo4a0o-HO85F4rz3cps9uWigjFRaLvZons6P50oL7V06ExJP16XZ8tgoUs0zqswaXNQorPKEFd6lhqBMRD_2zRf2A0X2nlZiYVNgkbY_ReKBQVKo2Vunsip0C_46UTN3eimSbZocbyiTKkWBH1nAI2ZzFPTRAeOSKceCJbLyNCVIKR1r73NHIP1XAShhpqboSFOtSNnweZyNUR9jzzG_-NDrSGL3EG7kSFWKmuL6o"/>
+</div>
+<h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 sm:mb-6 leading-tight">Start The Road To Recovery From Back Pain</h2>
+<p class="text-base sm:text-lg md:text-xl text-gray-200">Hundreds of Thousands have already treated their chronic pain without drugs or surgery with our Advanced Spinal Decompression Technology. This could be the answer you've been looking for. Sign up TODAY!</p>
+</div>
+<!-- Right Column: Lead Form -->
+<div class="lg:w-1/2 w-full max-w-lg mx-auto lg:mx-0">
+<div class="bg-white p-6 sm:p-8 rounded-lg shadow-2xl">
+<h3 class="font-heading text-xl sm:text-2xl font-bold text-brandDarkBlue mb-2 text-center">Yes, I Want To Try Spinal Decompression Therapy</h3>
+<p class="text-gray-600 text-[10px] sm:text-xs text-center mb-4 sm:mb-6">$75 Offer - Consultation, Qualifying Exam, X-ray/MRI Review (if necessary), Personalized treatment plan, and Trial Spinal decompression treatment ($397 Value)</p>
+
+<!-- GHL EMBED FORM: Replace the iframe src below with your GoHighLevel form embed URL -->
+<div id="ghl-form-container">
+  <iframe src="" style="border:none;width:100%;min-height:500px;" scrolling="no" title="Contact Form"></iframe>
+</div>
+<!-- END GHL EMBED FORM -->
+
+<p class="text-center mt-4 sm:mt-6 text-gray-700 font-bold text-sm sm:text-base">Or call: <a class="text-brandBlue" href="tel:8189753153">(818) 975-3153</a></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Contact & Form Section -->
+
+<!-- BEGIN: Main Footer -->
+<footer class="bg-[#001c30] text-white py-8 sm:py-12 border-t border-brandBlue/20">
+<div class="container mx-auto px-4 sm:px-6">
+<div class="flex flex-col sm:flex-row justify-between items-center mb-8 sm:mb-10 text-sm gap-4 sm:gap-6">
+<div class="flex-shrink-0">
+<img alt="Footer Logo" class="h-8 sm:h-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbFlGindPAM7n-S2824LdZqYO6EHTNIyyEr_b-dkf242MP9SkOgC6Zjf_7durnLdo2XSj4PlNu5vsL1YtyZYgSGebpWrghI8CKjuTVH5fhgwLW8LwipaxyG1bGU79rQkoTQQY6D34O15DBzIbVv_qdLVHEo8DcN_rQ1VkNQ2SU2OEN6HwmcJbW5X1Y2oDA72WdZ83zigkX955hujxyV_plqwcIaeHP8QeBQedtGyQQt_3y8fp5UsVm4Q1BXQFSTEL11ovt8tHxMbk"/>
+</div>
+<div class="text-center">
+<p class="text-gray-400 text-xs sm:text-sm">11239 Ventura Boulevard, Suite 213, Studio City CA 91604</p>
+</div>
+<div class="text-lg sm:text-xl font-bold">
+          (818) 975-3153
+        </div>
+</div>
+<div class="text-center text-[10px] text-gray-500 uppercase tracking-widest pt-6 sm:pt-8 border-t border-white/10">
+        &copy; 2023 Safeline usa - All Rights Reserved.
+      </div>
+</div>
+</footer>
+<!-- END: Main Footer -->
+</body></html>
